@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caseificio Pugliese - Formaggi Artigianali</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* RESET COMPLETO */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            color: #333;
+            background: #f8f9fa;
+            padding-top: 60px;
+        }
+        
+        /* HEADER COMPATTO PER MOBILE */
+        .header {
+            background: white;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .logo-icon {
+            width: 35px;
+            height: 35px;
+            background: #f0d9b5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8B4513;
+        }
+        
+        .logo-text {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #8B4513;
+        }
+        
+        /* CONTENUTO PRINCIPALE */
+        .container {
+            max-width: 100%;
+            padding: 0 12px;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        .hero h1 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        
+        .hero p {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #8B4513;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        /* SEZIONI COMPATTE */
+        .section {
+            padding: 30px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .section-title h2 {
+            font-size: 1.3rem;
+            color: #8B4513;
+            margin-bottom: 8px;
+        }
+        
+        /* PRODOTTI IN GRIGLIA VERTICALE */
+        .prodotti-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .prodotto-card {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            margin: 0 10px;
+        }
+        
+        .prodotto-icon {
+            width: 60px;
+            height: 60px;
+            background: #f0d9b5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+            color: #8B4513;
+        }
+        
+        .prodotto-nome {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #8B4513;
+            margin-bottom: 5px;
+        }
+        
+        /* CONTATTI COMPATTI */
+        .contatti {
+            background: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        .footer {
+            background: #8B4513;
+            color: white;
+            padding: 30px 0 15px;
+        }
+        
+        /* MOBILE FIRST */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 10px;
+            }
+            
+            .hero h1 {
+                font-size: 1.2rem;
+            }
+            
+            .prodotti-grid {
+                gap: 12px;
+            }
+            
+            .prodotto-card {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER MINIMAL -->
+    <div class="header">
+        <div class="container">
+            <div class="nav">
+                <div class="logo">
+                    <div class="logo-icon">🧀</div>
+                    <div class="logo-text">CASEIFICIO PUGLIESE</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container">
+                <h1>Caseificio Pugliese SRL</h1>
+                <p>Tradizione e qualità dal 1975</p>
+                <a href="#prodotti" class="btn">Vedi Prodotti</a>
+            </div>
+        </section>
+
+        <!-- STORIA -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>La Nostra Storia</h2>
+                </div>
+                <div style="text-align: center; padding: 0 10px;">
+                    <p>Il Caseificio Pugliese SRL nasce dalla tradizione della famiglia Cusmai.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODOTTI -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>I Nostri Prodotti</h2>
+                </div>
+                <div class="prodotti-grid">
+                    <div class="prodotto-card">
+                        <div class="prodotto-icon">🥛</div>
+                        <div class="prodotto-nome">Mozzarella</div>
+                        <p>Fior di latte artigianale</p>
+                    </div>
+                    <div class="prodotto-card">
+                        <div class="prodotto-icon">🧈</div>
+                        <div class="prodotto-nome">Burrata</div>
+                        <p>Cremosa e delicata</p>
+                    </div>
+                    <div class="prodotto-card">
+                            <div class="prodotto-icon">🔥</div>
+                            <div class="prodotto-nome">Scamorza</div>
+                            <p>Affumicata e saporita</p>
+                        </div>
+                    </div>
+                </section>
+
+        <!-- CONTATTI -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Contatti</h2>
+                </div>
+                <div style="text-align: center;">
+                    <p><strong>📍 Indirizzo:</strong></p>
+                    <p>Via Salvatore Di Giacomo, 4</p>
+                    <p>63074 San Benedetto del Tronto</p>
+                    <p><strong>📞 Telefono:</strong> 0735/369006</p>
+                    <p><strong>🕒 Orario:</strong> Lun-Sab</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div style="text-align: center;">
+                <p><strong>Caseificio Pugliese SRL</strong></p>
+                <p>Dal 1975, passione e qualità</p>
+            </div>
+        </footer>
+</body>
+</html>
